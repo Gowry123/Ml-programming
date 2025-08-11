@@ -1,0 +1,13 @@
+import joblib
+model=joblib.load("diamond_model.pkl")
+getcarat = int(input("enter the carat"))
+getcut = int(input("enter the cut"))
+getcolor = int(input("enter the color"))
+getclarity = int(input("enter the clarity"))
+getdepth = int(input("enter the depth"))
+gettable = int(input("enter the table"))
+getx= int(input("enter the x "))
+gety = int(input("enter the y "))
+getz = int(input("enter the z "))
+result = model.predict([[getcarat,getcut,getcolor,getclarity,getdepth,gettable,getx,gety,getz]])
+print(result)
